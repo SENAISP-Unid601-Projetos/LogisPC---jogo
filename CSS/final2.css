@@ -1,0 +1,113 @@
+.container{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  position: fixed;
+}
+
+h3{
+margin-top: -25px;
+  padding: 1px;
+}
+
+.area-canvas {
+ position: absolute;
+  width: 1500px;
+  height: 723px;
+  display: block;
+}
+
+.fundo{
+    position: relative;
+    z-index: 0;
+}
+
+.fundo img{
+  width: 1520px;
+}
+
+.comecar{
+  position: absolute;
+  margin-left: -600px;
+  background: #2B2374;
+  border: none;
+  margin-top: 580px;
+  border: sold 2px red;
+}
+
+#y{
+   width: 180px;
+}
+
+.conteudo-popup {
+  color: rgb(0, 0, 0);
+  width: 250px;
+  margin-bottom: 50px;
+  text-align: center;
+}
+
+.fundo-popup {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.6);
+  justify-content: center;
+  align-items: center;
+  z-index: 9;
+}
+
+.popup {
+  display: flex;
+  position: fixed;
+  top: 30px;
+  width: 350px;
+  height: 480px;
+  justify-content: center;
+  align-items: center;
+  background-image: url("../IMG/prancheta.png");
+  background-repeat: no-repeat;
+  background-size: cover;
+  z-index: 10;
+  padding: 20px;
+}
+
+.jogar{
+   width: 50px;
+  height: 50px;
+  position: fixed;
+  top: 430px;
+  left: 800px;
+  background-color: #F9F2E5;
+  border: none;
+  z-index: 15;
+}
+
+#jogo{
+  width: 80px;
+}
+
+.fechar {
+  cursor: pointer;
+  border: none;
+  background-color: none;
+  margin-right: 500px;
+  margin-top: -100px;
+  background-color: #F9F2E5;
+}
+
+#x{
+  width: 24px;
+}
+
+@font-face {
+  font-family: fonte;
+  src: url(../FONT/caviar_dreams/CaviarDreams.ttf);
+}
+body{
+  font-family: fonte;
+}

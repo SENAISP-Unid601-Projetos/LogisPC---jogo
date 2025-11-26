@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Final 1</title>
+  <link rel="stylesheet" href="./CSS/final1.css" />
+  <script src="./JS/spritesheet.js"></script>
+  <script src="./JS/cenario.js"></script>
+  <link rel="shortcut icon" type="imagex/png" href="IMG/logo.ico">
+</head>
+
+<body>
+  <div class="area-canvas">
+    <canvas id="meuCanvas" width="1500" height="723"></canvas>
+  </div>
+
+  <div class="container">
+    <div class="prateleira">
+      <img src="./IMG/prateleira.png" alt="" class="um" />
+      <img src="./IMG/prateleira.png" alt="" class="dois" />
+      <img src="./IMG/prateleira.png" alt="" class="tres" />
+    </div>
+
+    <div class="fundo">
+      <img src="./IMG/image.png" alt="" />
+    </div>
+
+    <!-- BOTÃO QUE ABRE O POPUP -->
+    <button class="comecar" onclick="abrirPopup()">
+      <img src="./IMG/proxima_fase.png" alt="Próxima fase" id="y"/>
+    </button>
+  </div>
+
+  <!-- POPUP PADRÃO -->
+  <div id="popupFundo" class="fundo-popup"> <!--popupFundo= fundo     fundo-popup= fundos-->
+    <div id="oPopup" class="popup"> <!--oPopup= novo         popup= denovo-->
+      <div class="conteudo-popup"> <!-- conteudo-popup= assunto-->
+        <button class="fechar" onclick="fecharPopup()">
+          <img src="./IMG/x.png" alt="x" id="x" />
+        </button>
+        <h3>FASE 2</h3>
+        <p>
+          Separação de pedidos e organização:
+Aqui é onde o jogador verá todos os pedidos,
+e partir daí, ele terá que separar a quantidade 
+certa de caixas e organizar dentro do caminhão 
+que sairá para entrega. Deverá colocar o carrinho dentro do caminhão para descarregar. Isso é importante porque 
+organizar corretamente os pedidos no caminhão evita o esquecimento 
+de mercadorias e erros nas entregas.
+        </p>
+        <button class="jogar" onclick="window.location.href = 'fase2.html'">
+          <img src="./IMG/play.png" alt="jogar" id="jogo">
+        </button>
+      </div>
+    </div>
+    </div>
+
+  <script src="./JS/final1.js"></script>
+</body>
+</html>

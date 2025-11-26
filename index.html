@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pt">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LOGIS PC</title>
+    <link rel="stylesheet" href="./CSS/style.css" />
+    <script src="./JS/script1.js"></script>
+    <link rel="shortcut icon" type="imagex/png" href="IMG/logo.ico">
+  </head>
+  <body>
+
+    <button id="espaco" class="botao" onclick="abrirPopup()">
+      <img src="./IMG/how_to_play.png" alt="How to play" />
+    </button>
+
+    <button id="espacoo" class="botao" onclick="abrir()"> <!--abrirPopup= abrir-->
+      <img src="./IMG/play.png" alt="jogar" />
+    </button>
+
+    <button id="espacooo" class="botao" onclick="abrir2()">
+      <img src="./IMG/creditos.png" alt="creditos" />
+    </button>
+
+
+
+    <div id="popupFundo" class="fundo-popup">
+    <div id="oPopup" class="popup">
+      <div class="conteudo-popup">
+
+        <button class="fechar" onclick="fecharPopup()">
+          <img src="./IMG/x.png" alt="x" id="x" />
+        </button>
+        <p>
+          
+          <img src="./IMG/como.png" alt="como" class="como">
+        </p>
+      </div>
+    </div>
+    </div>
+
+
+
+     <div id="popupFundo2" class="fundo-popup"> <!--popupFundo= fundo     fundo-popup= fundos-->
+    <div id="novo" class="denovo"> <!--oPopup= novo         popup= denovo-->
+      <div class="assunto"> <!-- conteudo-popup= assunto-->
+        <button class="fechar" onclick="fechar()">
+          <img src="./IMG/x.png" alt="x" id="x" />
+        </button>
+        <h3>FASE 1</h3>
+        <p>
+          Organização de Prateleiras:
+Nesta primeira fase, o jogador é responsável por organizar o estoque, 
+colocando cada produto no lugar correto das prateleiras conforme sua categoria.
+Essa etapa é essencial para garantir que os pedidos 
+sejam preparados de forma rápida, precisa e eficiente, simulando o dia a dia da 
+logística em um centro de distribuição.
+        </p>
+        <button class="jogar" onclick="window.location.href = 'fase1.html'">
+          <img src="./IMG/play.png" alt="jogar" id="jogo">
+        </button>
+      </div>
+    </div>
+    </div>
+
+
+
+     <div id="popupFundo3" class="fundo-popup"> <!--popupFundo= fundo     fundo-popup= fundos-->
+    <div id="novo" class="denovo"> <!--oPopup= novo         popup= denovo-->
+      <div class="assunto"> <!-- conteudo-popup= assunto-->
+        <button class="fechar" onclick="fechar2()">
+          <img src="./IMG/x.png" alt="x" id="x" />
+        </button>
+        <h3>Créditos</h3>
+        <p>
+🖱️ Desenvolvimento e Programação: Kamilly e Sabrina <br>
+<br>
+🖱️ Design e Ilustrações: Angelina e Larissa <br>
+<br>
+🖱️ Roteiro e Conteúdo: Todas do grupo <br>
+<br>
+🖱️ Ferramentas Utilizadas: HTML, CSS, JavaScript, Piskel.
+        </p>
+        <button class="jogar" onclick="fechar2()">
+        </button>
+      </div>
+    </div>
+    </div>
+  </body>
+</html>

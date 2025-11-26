@@ -1,0 +1,37 @@
+body {
+        background-color: #fef7ea;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        height: 100vh;
+        font-family: fonte;
+      }
+      @font-face {
+        font-family: fonte;
+        src: url(../FONT/caviar_dreams/CaviarDreams_Bold.ttf);
+      }
+      canvas {
+        border: 2px solid #333;
+        image-rendering: pixelated;
+        cursor: crosshair;
+      }
+      #info {
+        margin-top: 10px;
+        font-size: 18px;
+        text-align: center;
+      }
+      #controls {
+        margin-top: 6px;
+      }
+      .resetar {
+        width: 200px;
+        border: none;
+        background-color: #fef7ea;
+      }
+      button {
+        padding: 6px 10px;
+        font-size: 14px;
+      }
+
+

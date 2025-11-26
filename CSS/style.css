@@ -1,0 +1,146 @@
+#botoes {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  height: 500px;
+}
+.popup {
+  display: flex;
+  position: fixed;
+  top: 30px;
+  width: 350px;
+  height: 480px;
+  justify-content: center;
+  align-items: center;
+  background-image: url("../IMG/prancheta.png");
+  background-repeat: no-repeat;
+  background-size: cover;
+  z-index: 10;
+  padding: 20px;
+}
+
+.conteudo-popup {
+  color: rgb(0, 0, 0);
+  width: 250px;
+  margin-bottom: 32px;
+  text-align: center;
+}
+
+.oPopup {
+  margin-top: 0;
+}
+
+.fechar {
+  cursor: pointer;
+  border: none;
+  background-color: none;
+  margin-right: 500px;
+  margin-top: -100px;
+  background-color: #F9F2E5;
+}
+.fundo-popup {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.6);
+  justify-content: center;
+  align-items: center;
+  z-index: 9;
+}
+.botao {
+  width: 200px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: row;
+  position: relative;
+  top: 480px;
+  background-color: #f1dac0;
+  border: none;
+}
+
+#espaco {
+  margin: 10px;
+}
+#espacoo {
+  margin: 10px;
+}
+#espacooo {
+  margin: 10px;
+}
+#x {
+  width: 24px;
+}
+
+body {
+  background-image: url("../IMG/tela\ inicial.png");
+  background-size: 1530px;
+  z-index: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: row;
+  font-family: fonte;
+}
+h3 {
+  margin-top: -25px;
+  padding: 1px;
+}
+img {
+  width: 150px;
+}
+
+#novo{
+  margin-top: 0;
+}
+
+.denovo{
+  display: flex;
+  position: fixed;
+  top: 30px;
+  width: 350px;
+  height: 480px;
+  justify-content: center;
+  align-items: center;
+  background-image: url("../IMG/prancheta.png");
+  background-repeat: no-repeat;
+  background-size: cover;
+  z-index: 10;
+  padding: 20px;
+}
+
+.assunto{
+  color: rgb(0, 0, 0);
+  width: 250px;
+  margin-bottom: 32px;
+  text-align: center;
+}
+
+.jogar{
+   width: 50px;
+  height: 50px;
+  position: fixed;
+  top: 430px;
+  left: 800px;
+  background-color: #F9F2E5;
+  border: none;
+  z-index: 15;
+}
+
+#jogo{
+  width: 80px;
+}
+
+.como{
+  width: 370px;
+  margin-left: -60px;
+}
+
+@font-face {
+  font-family: "fonte";
+  src: url(../FONT/caviar_dreams/CaviarDreams.ttf);
+}

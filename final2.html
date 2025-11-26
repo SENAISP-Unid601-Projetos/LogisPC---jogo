@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Final 2</title>
+  <link rel="stylesheet" href="./CSS/final2.css" />
+  <script src="./JS/spritesheet.js"></script>
+  <script src="./JS/cenario.js"></script>
+  <link rel="shortcut icon" type="imagex/png" href="IMG/logo.ico">
+</head>
+
+<body>
+  <div class="area-canvas">
+    <canvas id="meuCanvas" width="1520" height="723"></canvas>
+  </div>
+
+  <div class="container">
+    <div class="fundo">
+      <img src="./IMG/caminhao_fechado.png" alt="" />
+    </div>
+
+    <!-- BOTÃO QUE ABRE O POPUP -->
+    <button class="comecar" onclick="abrirPopup()">
+      <img src="./IMG/proxima_fase.png" alt="Próxima fase" id="y"/>
+    </button>
+  </div>
+
+  <!-- POPUP PADRÃO -->
+  <div id="popupFundo" class="fundo-popup"> <!--popupFundo= fundo     fundo-popup= fundos-->
+    <div id="oPopup" class="popup"> <!--oPopup= novo         popup= denovo-->
+      <div class="conteudo-popup"> <!-- conteudo-popup= assunto-->
+        <button class="fechar" onclick="fecharPopup()">
+          <img src="./IMG/x.png" alt="x" id="x" />
+        </button>
+        <h3>FASE 3</h3>
+        <p>
+          Simulação de entregas: 
+          <br>
+          Essa é a ultima parte do jogo, 
+          onde o jogador deve fazer uma simulação 
+          da entrega dos produtos, escolhendo o 
+          menor trajeto para a entrega. Simular entregas e escolher 
+          o menor trajeto é importante para reduzir custos, economizar tempo, 
+          aumentar a produtividade, garantir entregas rápidas e ainda diminuir 
+          o impacto ambiental.
+
+        </p>
+        <button class="jogar" onclick="window.location.href = 'fase3.html'">
+          <img src="./IMG/play.png" alt="jogar" id="jogo">
+        </button>
+      </div>
+    </div>
+    </div>
+
+  <script src="./JS/final2.js"></script>
+</body>
+</html>

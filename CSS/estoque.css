@@ -1,0 +1,99 @@
+body {
+  background-color: #f1dac0;
+  text-align: center;
+  font-family: "peixe";
+}
+@font-face {
+    font-family: "peixe";
+    src: url(../FONT/caviar_dreams/CaviarDreams.ttf);
+  }
+canvas {
+  display: block;
+  margin: 20px auto;
+}
+
+#cronometro {
+  font-size: 45px;
+  color: black;
+  margin-top: -20px;
+}
+
+#frase{
+  font-family: "peixe"  ;
+}
+
+.image{
+  position:absolute;
+  margin-left: 139px;
+  z-index:-1;
+  width: 300px;
+  margin-top: 90px;
+}
+
+.dois{
+  position:absolute;
+  margin-left: 429px;
+  z-index:-1;
+  width: 300px;
+  margin-top: 90px;
+}
+
+.tres{
+  position:absolute;
+  margin-left: -151px;
+  z-index:-1;
+  width: 300px;
+  margin-top: 90px;
+}
+
+.quatro{
+  position:absolute;
+  margin-left: -440px;
+  z-index:-1;
+  width: 300px;
+  margin-top: 90px;
+}
+
+.cinco{
+  position:absolute;
+  margin-left: -731px;
+  z-index:-1;
+  width: 300px;
+  margin-top: 90px;
+}
+
+.modal {
+  display: none; /* fica escondido por padrão */
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.6); /* fundo semi-transparente */
+  justify-content: center;
+  align-items: center;
+  z-index: 1000; /* sobre tudo */
+}
+
+.modal-content {
+  background: #fef7ea;
+  border-radius: 5px;
+  border: 5px solid #49280D;
+  padding: 30px;
+  border-radius: 10px;
+  text-align: center;
+  font-size: 1.2em;
+}
+.modal-content button {
+  margin-top: 15px;
+  padding: 8px 20px;
+  font-size: 1em;
+  cursor: pointer;
+  border: none;
+  background-color: #49280D;
+  color: white;
+  border-radius: 5px;
+}
+.modal-content button:hover {
+  background-color: #894A17;
+}

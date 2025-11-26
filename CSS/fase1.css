@@ -1,0 +1,59 @@
+.container{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  position: fixed;
+}
+
+.area-canvas {
+ position: absolute;
+  width: 1500px;
+  height: 723px;
+  display: block;
+}
+
+.um {
+  position: absolute; /* Posiciona em relação ao canvas */
+  bottom: 60px; /* Exemplo: encostada embaixo */
+  left: 60px;   /* Alinhada à esquerda */
+  width: 15%; /* Opcional, para cobrir toda a largura */
+  pointer-events: none; /* Faz a imagem não bloquear cliques no canvas */
+  z-index: 12;
+}
+
+.tres{
+    position: absolute; /* Posiciona em relação ao canvas */
+  bottom: 60px; /* Exemplo: encostada embaixo */
+  left: 400px;   /* Alinhada à esquerda */
+  width: 15%; /* Opcional, para cobrir toda a largura */
+  pointer-events: none; /* Faz a imagem não bloquear cliques no canvas */
+  z-index: 11;
+}
+
+.dois{
+    position: absolute; /* Posiciona em relação ao canvas */
+  bottom: 60px; /* Exemplo: encostada embaixo */
+  left: 1240px;   /* Alinhada à esquerda */
+  width: 15%; /* Opcional, para cobrir toda a largura */
+  pointer-events: none; /* Faz a imagem não bloquear cliques no canvas */
+  z-index: 10;
+}
+
+.fundo{
+    position: relative;
+    z-index: 0;
+}
+
+.comecar{
+  position: absolute;
+  margin-left: 390px;
+  background: #FEF7EA;
+  border: none;
+  margin-top: 620px;
+}
+
+#x{
+  width: 130px;
+}
