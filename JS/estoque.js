@@ -3,12 +3,12 @@ const ctx = canvas.getContext("2d");
 
 // --- 1. CARREGAR AS IMAGENS ---
 const imageSources = {
-  "rosa": "../IMG/rosa.png",
-  "roxa": "../IMG/roxa.png",
-  "azul": "../IMG/azul.png",
-  "verde": "../IMG/verde.png",
-  "vermelha": "../IMG/vermelha.png",
-  "empty": "../IMG/slot_vazio.png"
+  "rosa": "./IMG/rosa.png",
+  "roxa": "./IMG/roxa.png",
+  "azul": "./IMG/azul.png",
+  "verde": "./IMG/verde.png",
+  "vermelha": "./IMG/vermelha.png",
+  "empty": "./IMG/slot_vazio.png"
 };
 
 const images = {};
